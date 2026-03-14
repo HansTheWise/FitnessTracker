@@ -8,7 +8,7 @@ asyncpg==0.30.0  # Async PostgreSQL Driver (WICHTIG: Ersetzt psycopg für async)
 # psycopg[binary] NICHT nutzen bei async SQLAlchemy!
 
 # Authentication & Security
-pyjwt==2.9.0
+pyjwt==2.12.0
 passlib[bcrypt]==1.7.4
 bcrypt==4.0.1
 
